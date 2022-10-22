@@ -3,20 +3,22 @@ As a standard, it is recommended to you a standard naming convention when creati
 The suggested name is `MyPlugin.Module` (Where MyPlugin is name of the module you are creating)
 
 Once you create your Project you will need to edit the csproj file and add the following below `<TargetFramework>net6.0</TargetFramework>`
-Lastly, Create 3 Directories.
-
-* Classes (This is were you will put any supporting classes such as Database actions)
-* Commands (This is where you will create your Command based classes)
-* ApplicationCommands (This is where you will create you Slash Command Specific Classes)
 
 ```xml
 <CopyLocalLockFileAssemblies>true</CopyLocalLockFileAssemblies>
 <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
 ```
 
+Lastly, Create 3 Directories.
+
+* Classes (This is were you will put any supporting classes such as Database actions)
+* Commands (This is where you will create your Command based classes)
+* ApplicationCommands (This is where you will create you Slash Command Specific Classes)
+
+
 Lets start by creating a class called `MyPlugin` and a class called `Options` 
 
-Now, depending of if you are using Sharding or not there are a few differences
+Now, depending on if you are using Sharding or not there are a few differences
 
 For One-Off Bots We will have the MyPlugin class extend `IPlugin` and for a bot that will be in multiple servers and require sharding we need to extend `IShardPlugin`
 
